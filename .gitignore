@@ -1,0 +1,29 @@
+# Chat Distillation Pipeline — generated outputs
+*.json
+!data/*
+
+# Output directory
+output/
+data/
+
+# Spike artifacts
+parsed_*.json
+skipped_*.json
+single_test_output.json
+failed_xml_output.txt
+initialprompt.xml
+# Python
+__pycache__/
+*.pyc
+.venv/
+.github/
+
+# UV
+.python-version
+
+# OS
+.DS_Store
+
+# Editor
+.vscode/
+*.swp

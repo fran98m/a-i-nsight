@@ -1,5 +1,4 @@
-# Chat Distillation Pipeline
-
+# A-I-nsight
 **Extract, parse, and analyze chat histories from Claude, ChatGPT, and Google Gemini using a local LLM.**
 
 Convert raw exported conversations into structured, actionable insights: goal achievement rates, skill progression, learning patterns, session analytics, and cross-platform topic mapping.

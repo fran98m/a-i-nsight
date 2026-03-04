@@ -19,7 +19,7 @@ This pipeline ingests AI chat exports (Claude, OpenAI/ChatGPT, Google Gemini via
 
 | Output | Purpose |
 |--------|---------|
-| **repeated_topics.json** | 7,811 unique tools/concepts with frequency, first/last seen |
+| **repeated_topics.json** | Unique tools/concepts with frequency, first/last seen |
 | **timeline.md** | Monthly progression narrative and statistics |
 | **unresolved.md** | Open questions by domain |
 | **skills_progression.json** | Learned → demonstrated skill tracking (fuzzy matching) |
